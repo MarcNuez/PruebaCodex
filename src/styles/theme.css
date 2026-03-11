@@ -1,0 +1,229 @@
+:root {
+  --color-background: #f8f3ed;
+  --color-background-soft: #f1e7dc;
+  --color-surface: rgba(255, 252, 248, 0.88);
+  --color-surface-strong: #fffaf5;
+  --color-primary: #5f7768;
+  --color-primary-deep: #42584b;
+  --color-secondary: #d38d77;
+  --color-secondary-soft: #e7c5b6;
+  --color-accent: #8da2a4;
+  --color-text: #4b4a45;
+  --color-text-muted: #726e67;
+  --color-border: rgba(95, 119, 104, 0.14);
+  --color-white: #ffffff;
+  --shadow-soft: 0 20px 60px rgba(102, 91, 76, 0.12);
+  --shadow-card: 0 18px 35px rgba(116, 98, 76, 0.1);
+  --radius-large: 32px;
+  --radius-medium: 22px;
+  --radius-small: 16px;
+  --container-width: 1180px;
+  --gradient-hero-left: rgba(211, 141, 119, 0.12);
+  --gradient-hero-right: rgba(141, 162, 164, 0.12);
+  --gradient-body-start: #fcf8f3;
+  --gradient-body-end: #fbf7f1;
+  --gradient-tint: rgba(241, 231, 220, 0.55);
+  --gradient-tint-end: rgba(248, 243, 237, 0.25);
+  --theme-selector-bg: rgba(255, 255, 255, 0.68);
+  --theme-selector-border: rgba(95, 119, 104, 0.16);
+}
+
+:root[data-theme='brisa-botanica'] {
+  --color-background: #f3f4ee;
+  --color-background-soft: #e4ebe0;
+  --color-surface: rgba(252, 254, 249, 0.9);
+  --color-surface-strong: #fbfdf8;
+  --color-primary: #60796e;
+  --color-primary-deep: #42574e;
+  --color-secondary: #c98767;
+  --color-secondary-soft: #e6c6b6;
+  --color-accent: #7e96a1;
+  --color-text: #454942;
+  --color-text-muted: #687065;
+  --color-border: rgba(96, 121, 110, 0.14);
+  --shadow-soft: 0 20px 60px rgba(90, 102, 87, 0.12);
+  --shadow-card: 0 18px 35px rgba(93, 101, 88, 0.1);
+  --gradient-hero-left: rgba(201, 135, 103, 0.11);
+  --gradient-hero-right: rgba(126, 150, 161, 0.14);
+  --gradient-body-start: #f8faf4;
+  --gradient-body-end: #f5f6ef;
+  --gradient-tint: rgba(228, 235, 224, 0.64);
+  --gradient-tint-end: rgba(243, 244, 238, 0.25);
+  --theme-selector-bg: rgba(251, 253, 248, 0.78);
+  --theme-selector-border: rgba(96, 121, 110, 0.18);
+}
+
+:root[data-theme='marfil-clinico'] {
+  --color-background: #f5f1ea;
+  --color-background-soft: #ebe4db;
+  --color-surface: rgba(255, 252, 249, 0.92);
+  --color-surface-strong: #fffdfa;
+  --color-primary: #536b72;
+  --color-primary-deep: #384d53;
+  --color-secondary: #b89a7d;
+  --color-secondary-soft: #decdbd;
+  --color-accent: #8fa1a7;
+  --color-text: #474844;
+  --color-text-muted: #6e6c66;
+  --color-border: rgba(83, 107, 114, 0.14);
+  --shadow-soft: 0 20px 60px rgba(93, 95, 89, 0.12);
+  --shadow-card: 0 18px 35px rgba(102, 100, 94, 0.1);
+  --gradient-hero-left: rgba(184, 154, 125, 0.13);
+  --gradient-hero-right: rgba(143, 161, 167, 0.14);
+  --gradient-body-start: #fbf8f4;
+  --gradient-body-end: #f6f2ec;
+  --gradient-tint: rgba(235, 228, 219, 0.7);
+  --gradient-tint-end: rgba(245, 241, 234, 0.28);
+  --theme-selector-bg: rgba(255, 252, 249, 0.82);
+  --theme-selector-border: rgba(83, 107, 114, 0.16);
+}
+
+:root[data-theme='aurora-calma'] {
+  --color-background: #f6efe8;
+  --color-background-soft: #efe1d8;
+  --color-surface: rgba(255, 250, 246, 0.9);
+  --color-surface-strong: #fffaf7;
+  --color-primary: #6a7f77;
+  --color-primary-deep: #49605a;
+  --color-secondary: #d79b83;
+  --color-secondary-soft: #ebcdbf;
+  --color-accent: #9ba8b2;
+  --color-text: #4b4745;
+  --color-text-muted: #766d68;
+  --color-border: rgba(106, 127, 119, 0.14);
+  --shadow-soft: 0 20px 60px rgba(113, 93, 84, 0.12);
+  --shadow-card: 0 18px 35px rgba(116, 97, 85, 0.1);
+  --gradient-hero-left: rgba(215, 155, 131, 0.12);
+  --gradient-hero-right: rgba(155, 168, 178, 0.15);
+  --gradient-body-start: #fcf8f4;
+  --gradient-body-end: #f7f0e9;
+  --gradient-tint: rgba(239, 225, 216, 0.68);
+  --gradient-tint-end: rgba(246, 239, 232, 0.28);
+  --theme-selector-bg: rgba(255, 250, 246, 0.8);
+  --theme-selector-border: rgba(106, 127, 119, 0.16);
+}
+
+:root[data-theme='roble-vital'] {
+  --color-background: #f4efe7;
+  --color-background-soft: #e9dfd1;
+  --color-surface: rgba(253, 249, 243, 0.9);
+  --color-surface-strong: #fefaf5;
+  --color-primary: #66705d;
+  --color-primary-deep: #474f40;
+  --color-secondary: #bf8665;
+  --color-secondary-soft: #e2c2b0;
+  --color-accent: #8d9a90;
+  --color-text: #4b473f;
+  --color-text-muted: #71695f;
+  --color-border: rgba(102, 112, 93, 0.14);
+  --shadow-soft: 0 20px 60px rgba(108, 96, 80, 0.12);
+  --shadow-card: 0 18px 35px rgba(111, 96, 81, 0.1);
+  --gradient-hero-left: rgba(191, 134, 101, 0.11);
+  --gradient-hero-right: rgba(141, 154, 144, 0.13);
+  --gradient-body-start: #faf6f0;
+  --gradient-body-end: #f5efe7;
+  --gradient-tint: rgba(233, 223, 209, 0.66);
+  --gradient-tint-end: rgba(244, 239, 231, 0.28);
+  --theme-selector-bg: rgba(253, 249, 243, 0.78);
+  --theme-selector-border: rgba(102, 112, 93, 0.16);
+}
+
+:root[data-theme='rosa-terra'] {
+  --color-background: #f8eeef;
+  --color-background-soft: #f1dfe2;
+  --color-surface: rgba(255, 249, 249, 0.9);
+  --color-surface-strong: #fffafb;
+  --color-primary: #8c5d67;
+  --color-primary-deep: #68414a;
+  --color-secondary: #cf7e88;
+  --color-secondary-soft: #ebc1c8;
+  --color-accent: #b28f96;
+  --color-text: #514548;
+  --color-text-muted: #7a6a6e;
+  --color-border: rgba(140, 93, 103, 0.14);
+  --shadow-soft: 0 20px 60px rgba(120, 82, 90, 0.13);
+  --shadow-card: 0 18px 35px rgba(124, 85, 93, 0.1);
+  --gradient-hero-left: rgba(207, 126, 136, 0.15);
+  --gradient-hero-right: rgba(178, 143, 150, 0.14);
+  --gradient-body-start: #fcf6f7;
+  --gradient-body-end: #f8eff0;
+  --gradient-tint: rgba(241, 223, 226, 0.72);
+  --gradient-tint-end: rgba(248, 238, 239, 0.28);
+  --theme-selector-bg: rgba(255, 250, 251, 0.82);
+  --theme-selector-border: rgba(140, 93, 103, 0.18);
+}
+
+:root[data-theme='azul-bruma'] {
+  --color-background: #eef4f6;
+  --color-background-soft: #dde8ed;
+  --color-surface: rgba(249, 252, 253, 0.9);
+  --color-surface-strong: #fcfeff;
+  --color-primary: #5d7d8a;
+  --color-primary-deep: #3e5a66;
+  --color-secondary: #c09c85;
+  --color-secondary-soft: #e3ccbf;
+  --color-accent: #8da9b7;
+  --color-text: #455058;
+  --color-text-muted: #67737b;
+  --color-border: rgba(93, 125, 138, 0.14);
+  --shadow-soft: 0 20px 60px rgba(83, 110, 122, 0.12);
+  --shadow-card: 0 18px 35px rgba(87, 111, 121, 0.1);
+  --gradient-hero-left: rgba(192, 156, 133, 0.12);
+  --gradient-hero-right: rgba(141, 169, 183, 0.16);
+  --gradient-body-start: #f7fbfc;
+  --gradient-body-end: #edf4f7;
+  --gradient-tint: rgba(221, 232, 237, 0.74);
+  --gradient-tint-end: rgba(238, 244, 246, 0.3);
+  --theme-selector-bg: rgba(252, 254, 255, 0.8);
+  --theme-selector-border: rgba(93, 125, 138, 0.17);
+}
+
+:root[data-theme='azul-costero'] {
+  --color-background: #edf4f8;
+  --color-background-soft: #dce9f0;
+  --color-surface: rgba(248, 252, 255, 0.91);
+  --color-surface-strong: #fbfdff;
+  --color-primary: #4f7d95;
+  --color-primary-deep: #31576e;
+  --color-secondary: #d6a38c;
+  --color-secondary-soft: #ebcfbf;
+  --color-accent: #7fa6bb;
+  --color-text: #41505a;
+  --color-text-muted: #65757f;
+  --color-border: rgba(79, 125, 149, 0.14);
+  --shadow-soft: 0 20px 60px rgba(73, 109, 128, 0.12);
+  --shadow-card: 0 18px 35px rgba(79, 112, 130, 0.1);
+  --gradient-hero-left: rgba(214, 163, 140, 0.12);
+  --gradient-hero-right: rgba(127, 166, 187, 0.18);
+  --gradient-body-start: #f7fbfd;
+  --gradient-body-end: #eef5f9;
+  --gradient-tint: rgba(220, 233, 240, 0.74);
+  --gradient-tint-end: rgba(237, 244, 248, 0.28);
+  --theme-selector-bg: rgba(251, 253, 255, 0.82);
+  --theme-selector-border: rgba(79, 125, 149, 0.18);
+}
+
+:root[data-theme='indigo-sereno'] {
+  --color-background: #eff1f8;
+  --color-background-soft: #e0e4f1;
+  --color-surface: rgba(250, 251, 255, 0.9);
+  --color-surface-strong: #fcfdff;
+  --color-primary: #64749a;
+  --color-primary-deep: #455577;
+  --color-secondary: #c79a8d;
+  --color-secondary-soft: #e5c9c1;
+  --color-accent: #98a6c4;
+  --color-text: #474b58;
+  --color-text-muted: #6d7282;
+  --color-border: rgba(100, 116, 154, 0.14);
+  --shadow-soft: 0 20px 60px rgba(90, 100, 134, 0.13);
+  --shadow-card: 0 18px 35px rgba(92, 102, 135, 0.1);
+  --gradient-hero-left: rgba(199, 154, 141, 0.12);
+  --gradient-hero-right: rgba(152, 166, 196, 0.18);
+  --gradient-body-start: #f8f9fd;
+  --gradient-body-end: #f0f2f8;
+  --gradient-tint: rgba(224, 228, 241, 0.75);
+  --gradient-tint-end: rgba(239, 241, 248, 0.3);
+  --theme-selector-bg: rgba(252, 253, 255, 0.82);
+  --theme-selector-border: rgba(100, 116, 154, 0.18);
+}
